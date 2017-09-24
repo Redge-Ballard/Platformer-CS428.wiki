@@ -1,0 +1,3 @@
+Welcome to the Platformer-CS428 wiki!
+
+## Table of Contents
