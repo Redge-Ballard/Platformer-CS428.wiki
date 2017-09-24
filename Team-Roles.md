@@ -12,17 +12,17 @@
 * The UX Designer will work on anything involving the game’s interface, from the pause menu to the transitions to a new level. Most of the UX Designer’s communication will be with the Project Manager and the Chief Architect, but the Designer should be able to code alone for most of the work and be able to thoroughly test and design the User Experience.
 * Jesse
 ### Graphics Designer
-*The graphics designer will be responsible for designing the pieces of the game that require a more artistic touch. This includes the main game character, scenery, special effects, and all other non-UI items that are necessary.
+* The graphics designer will be responsible for designing the pieces of the game that require a more artistic touch. This includes the main game character, scenery, special effects, and all other non-UI items that are necessary.
 *Redge
 ### Sound Designer
-*The sound designer finds, inserts, and/or creates sound and music for the game; he will communicate with the graphics designer and UI design to coordinate timing of sound output.
-*Stephen
+* The sound designer finds, inserts, and/or creates sound and music for the game; he will communicate with the graphics designer and UI design to coordinate timing of sound output.
+* Stephen
 ### Level Designer
-*The level designer will come up with how the different components of the game will fit together. The level designer is responsible for creating the levels and insure that they flow well. Final level design will come down to him. 
-*Trevor
+* The level designer will come up with how the different components of the game will fit together. The level designer is responsible for creating the levels and insure that they flow well. Final level design will come down to him. 
+* Trevor
 ### Multiplayer/Networking Specialist/Grand Poobah?
-*Networking specialist is responsible for ensuring the viability of Multiplayer interaction in the framework, as well as constructing it when it becomes actualized. He must ensure all separate groups understand how to interface with the Networking code to not cause glitches.
-*Matthew
+* Networking specialist is responsible for ensuring the viability of Multiplayer interaction in the framework, as well as constructing it when it becomes actualized. He must ensure all separate groups understand how to interface with the Networking code to not cause glitches.
+* Matthew
 ### QA
-*The quality assurance team is responsible for ensuring product functionality. It also submit bug tickets to developers, and tests those tickets. QA members work with developers to create automated tests for all parts of the system; they verify the purpose of each testable bit of code, and use this knowledge for test design. They also work with the chief architect, to more clearly understand the purpose of each bit of code in the overall design. 
+* The quality assurance team is responsible for ensuring product functionality. It also submit bug tickets to developers, and tests those tickets. QA members work with developers to create automated tests for all parts of the system; they verify the purpose of each testable bit of code, and use this knowledge for test design. They also work with the chief architect, to more clearly understand the purpose of each bit of code in the overall design. 
 *Sean, Stephen
