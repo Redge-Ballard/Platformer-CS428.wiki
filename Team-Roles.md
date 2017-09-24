@@ -13,7 +13,7 @@
 * Jesse
 ### Graphics Designer
 * The graphics designer will be responsible for designing the pieces of the game that require a more artistic touch. This includes the main game character, scenery, special effects, and all other non-UI items that are necessary.
-*Redge
+* Redge
 ### Sound Designer
 * The sound designer finds, inserts, and/or creates sound and music for the game; he will communicate with the graphics designer and UI design to coordinate timing of sound output.
 * Stephen
