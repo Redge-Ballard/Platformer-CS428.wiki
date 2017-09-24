@@ -4,3 +4,5 @@ Welcome to the Platformer-CS428 wiki!
 [[Organization Chart]]
 
 [[Team Roles]]
+
+[[Team Members]]
