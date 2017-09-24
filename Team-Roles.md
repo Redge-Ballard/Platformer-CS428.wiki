@@ -25,4 +25,4 @@
 * Matthew
 ### QA
 * The quality assurance team is responsible for ensuring product functionality. It also submit bug tickets to developers, and tests those tickets. QA members work with developers to create automated tests for all parts of the system; they verify the purpose of each testable bit of code, and use this knowledge for test design. They also work with the chief architect, to more clearly understand the purpose of each bit of code in the overall design. 
-*Sean, Stephen
+* Sean, Stephen
