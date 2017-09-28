@@ -5,3 +5,4 @@
 * Stephen Richins
 * Trevor Lyon
 * Sean George
+* Dallin Andersen
