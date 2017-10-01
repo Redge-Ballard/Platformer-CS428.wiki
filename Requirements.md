@@ -68,24 +68,24 @@ d. Teleporting traps
 
 Graphics
 1. Level components
-a. Traps
-b. Building blocks
-c. Background
-d. Special effects
-e. Power ups
-f. Goal point / checkpoint
-g. Minimap
+  a. Traps
+  b. Building blocks
+  c. Background
+  d. Special effects
+  e. Power ups
+  f. Goal point / checkpoint
+  g. Minimap
 2. Character
-a. Skins ?
-b. Powerup effects
+  a. Skins ?
+  b. Powerup effects
 3. UI
-a. Menu
-i. Main Menu
-ii. Level select
-iii. Settings
-b. Player info
-i. Powerups
-ii. Lives remaining
+  a. Menu
+    i. Main Menu
+    ii. Level select
+    iii. Settings
+  b. Player info
+    i. Powerups
+    ii. Lives remaining
 
 Sounds
 1. Character
@@ -94,7 +94,7 @@ Sounds
 4. Background Music
 5. Winning/Losing Music
 6. Menu selection
-a. Navigating
-b. Confirm/Decline
+  a. Navigating
+  b. Confirm/Decline
 
 
