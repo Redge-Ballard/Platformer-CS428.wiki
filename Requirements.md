@@ -1,13 +1,13 @@
  Side Scroller Requirements Document
 
-Jacob Whitaker
-Matthew Tays
-Jesse Robinson
-Redge Ballard
-Stephen Richins
-Trevor Lyon
-Sean George
-Dallin Andersen
+* Jacob Whitaker
+* Matthew Tays
+* Jesse Robinson
+* Redge Ballard
+* Stephen Richins
+* Trevor Lyon
+* Sean George
+* Dallin Andersen
 
 Purpose of Document
 The purpose of this document is to give an overview of our product and the specific
