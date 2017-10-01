@@ -58,10 +58,10 @@ Levels
 2. Multiple levels
 3. Point A to Point B (goal point)
 4. Traps/Obstacles
-a. Damaging traps
-b. Moving traps
-c. Slowing traps
-d. Teleporting traps
+1. Damaging traps
+2. Moving traps
+3. Slowing traps
+4. Teleporting traps
 5. Level design (puzzles and obstacle courses)
 6. Levels unlocked
 7. Replaying levels
