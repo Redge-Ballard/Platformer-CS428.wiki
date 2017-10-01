@@ -68,24 +68,24 @@ Levels
 
 Graphics
 1. Level components
-    a. Traps
-    b. Building blocks
-    c. Background
-    d. Special effects
-    e. Power ups
-    f. Goal point / checkpoint
-    g. Minimap
+    1. Traps
+    2. Building blocks
+    3. Background
+    4. Special effects
+    5. Power ups
+    6. Goal point / checkpoint
+    7. Minimap
 2. Character
-  a. Skins ?
-  b. Powerup effects
+    1. Skins ?
+    2. Powerup effects
 3. UI
-  a. Menu
-    i. Main Menu
-    ii. Level select
-    iii. Settings
-  b. Player info
-    i. Powerups
-    ii. Lives remaining
+    1. Menu
+        1. Main Menu
+        2. Level select
+        3. Settings
+    2. Player info
+        1. Powerups
+        2. Lives remaining
 
 Sounds
 1. Character
@@ -94,7 +94,7 @@ Sounds
 4. Background Music
 5. Winning/Losing Music
 6. Menu selection
-  a. Navigating
-  b. Confirm/Decline
+    1. Navigating
+    2. Confirm/Decline
 
 
