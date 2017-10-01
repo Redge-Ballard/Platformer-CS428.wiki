@@ -68,13 +68,13 @@ Levels
 
 Graphics
 1. Level components
-  a. Traps
-  b. Building blocks
-  c. Background
-  d. Special effects
-  e. Power ups
-  f. Goal point / checkpoint
-  g. Minimap
+    a. Traps
+    b. Building blocks
+    c. Background
+    d. Special effects
+    e. Power ups
+    f. Goal point / checkpoint
+    g. Minimap
 2. Character
   a. Skins ?
   b. Powerup effects
