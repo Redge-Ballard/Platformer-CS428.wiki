@@ -33,8 +33,8 @@ Menu Screen
 
 Character
 1. Keyboard input
-a. Movement
-b. Menu navigation
+    1. Movement
+    2. Menu navigation
 2. Mouse input?
 3. Customizable power-ups
 4. Graphics/Animation
