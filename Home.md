@@ -8,3 +8,5 @@ Welcome to the Platformer-CS428 wiki!
 [[Team Members]]
 
 [[Requirements]]
+
+[[Pert Chart]]
