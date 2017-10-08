@@ -10,3 +10,5 @@ Welcome to the Platformer-CS428 wiki!
 [[Requirements]]
 
 [[Pert Chart]]
+
+[[Gantt Chart]]
