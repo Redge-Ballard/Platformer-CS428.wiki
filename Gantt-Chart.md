@@ -1,1 +1,1 @@
-[[GANTT.jpg]]
+![](https://imgur.com/a/MZZXk)
