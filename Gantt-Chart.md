@@ -1,1 +1,1 @@
-[[images/GANTT.jpg]]
+[[GANTT.jpg]]
