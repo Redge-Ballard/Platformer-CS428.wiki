@@ -1,1 +1,1 @@
-[[(https://drive.google.com/open?id=0BzkeWRliQVHJUXlhdjViSnhQZDA)]]
+![](https://i.ytimg.com/vi/ibdDmhipDOQ/maxresdefault.jpg)
