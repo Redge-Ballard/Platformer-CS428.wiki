@@ -1,1 +1,1 @@
-[[images/Team Organization - Page 1.png]]
+[Org Chart](https://www.lucidchart.com/invitations/accept/3316525d-f0ea-4736-9fc4-6108df10819f)
