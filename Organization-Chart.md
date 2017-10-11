@@ -1,1 +1,1 @@
-[Org Chart](https://www.lucidchart.com/invitations/accept/3316525d-f0ea-4736-9fc4-6108df10819f)
+[Org Chart](https://drive.google.com/file/d/0B4j01IdoggxWTWx5RzNvUFBtNGc/view?usp=sharing)
