@@ -4,7 +4,7 @@
 * Jacob
 ### Chief Architect
 * The chief architect is responsible for coming up with how the program will fit together. This will be decisions about flow within the game and how the different pieces of the game will fit together. He will also be responsible for major decisions involving the code and technologies to use.
-* Redge
+* Dallin
 ### Programmer/Developer
 * Developers are responsible for writing the main script files that process the requirements of the game (physics, game features, etc.). They respond to tickets that are submitted from QA and then fix those tickets. 
 * Matthew (guru), Sean, Trevor
